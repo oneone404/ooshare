@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>OOShare | LD Cloud</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/grid.css">
+    <link rel="stylesheet" href="css/immersive.css">
+</head>
+<body>
+    <!-- MÀN HÌNH ĐĂNG NHẬP -->
+    <div id="authScreen" class="screen">
+        <div class="auth-box">
+            <h1>📍 OOShare</h1>
+            <input type="text" id="username" placeholder="Tài khoản">
+            <input type="password" id="password" placeholder="Mật khẩu">
+            <button onclick="login()">Đăng nhập</button>
+        </div>
+    </div>
+
+    <!-- MÀN HÌNH DANH SÁCH MÁY -->
+    <div id="gridScreen" class="screen">
+        <header>
+            <div class="header-left">
+                <h2>Bố cục:</h2>
+                <select id="layoutSelect" onchange="changeLayout(this.value)">
+                    <option value="1">1 Cột (To)</option>
+                    <option value="2">2 Cột (Vừa)</option>
+                    <option value="3" selected>3 Cột (Nhỏ)</option>
+                </select>
+            </div>
+            <button class="btn-logout" onclick="logout()">Đăng xuất</button>
+        </header>
+        <div id="deviceList" class="device-grid cols-3">
+            <!-- Render từ JS -->
+        </div>
+    </div>
+
+    <!-- MÀN HÌNH ĐIỀU KHIỂN (KHÔNG NÚT BẤM) -->
+    <div id="immersiveScreen" class="screen">
+        <span id="immersiveFps" class="fps-badge" style="position: fixed; top: 10px; left: 10px; z-index: 10000; background: rgba(0,0,0,0.5); font-weight: bold; color: #4ade80;">... FPS</span>
+        <canvas id="immersiveCanvas"></canvas>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

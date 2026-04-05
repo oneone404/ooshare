@@ -1,0 +1,36 @@
+#immersiveScreen {
+  background: #000;
+  display: none;
+}
+
+#immersiveScreen.active {
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+}
+
+#immersiveCanvas {
+  width: 100vw;
+  height: 100vh;
+  object-fit: contain; /* PC hoặc ngang đt thì để đen 2 chữ cho khỏi méo */
+}
+
+/* Lật ngang trên điện thoại dọc (Không nút bấm) */
+@media (max-width: 768px) and (orientation: portrait) {
+    #immersiveCanvas {
+        width: 100vh !important;
+        height: 100vw !important;
+        transform: rotate(90deg);
+        transform-origin: center center;
+        object-fit: fill; /* Kéo thẳng kín mép đt */
+    }
+}
+
+@media (max-width: 768px) and (orientation: landscape) {
+    #immersiveCanvas {
+        object-fit: fill;
+    }
+}

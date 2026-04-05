@@ -1,0 +1,78 @@
+.device-grid {
+  padding: 15px;
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(3, 1fr); /* Mac dinh */
+}
+
+.device-grid.cols-1 { grid-template-columns: 1fr; }
+.device-grid.cols-2 { grid-template-columns: repeat(2, 1fr); }
+.device-grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
+
+#gridScreen header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  background: var(--surface);
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.header-left { display: flex; align-items: center; gap: 10px; }
+.header-left h2 { font-size: 14px; opacity: 0.8; }
+
+#layoutSelect {
+    background: #0f172a;
+    color: white;
+    border: 1px solid rgba(255,255,255,0.1);
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+.btn-logout {
+    padding: 6px 12px;
+    background: rgba(239, 68, 68, 0.1);
+    color: #ef4444;
+    border: 1px solid rgba(239, 68, 68, 0.2);
+    border-radius: 6px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.device-card {
+  position: relative; 
+  background: #1e293b;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+.fps-badge {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: rgba(0,0,0,0.7);
+    color: #10b981; /* Màu xanh lá chuẩn tech */
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: 600;
+    pointer-events: none;
+    font-family: 'Courier New', Courier, monospace;
+    z-index: 10;
+}
+
+.device-card canvas {
+  width: 100%;
+  aspect-ratio: 16/9;
+  display: block;
+  background: #000;
+  object-fit: cover;
+}
+
+.device-info {
+    padding: 8px 12px;
+    font-size: 12px;
+    opacity: 0.8;
+}

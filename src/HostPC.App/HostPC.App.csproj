@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\HostPC.Core\HostPC.Core.csproj" />
+    <ProjectReference Include="..\HostPC.Discovery\HostPC.Discovery.csproj" />
+    <ProjectReference Include="..\HostPC.Registry\HostPC.Registry.csproj" />
+    <ProjectReference Include="..\HostPC.Input\HostPC.Input.csproj" />
+    <ProjectReference Include="..\HostPC.Capture\HostPC.Capture.csproj" />
+    <ProjectReference Include="..\HostPC.CommandServer\HostPC.CommandServer.csproj" />
+    <ProjectReference Include="..\HostPC.Diagnostics\HostPC.Diagnostics.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>OOShare</AssemblyName>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+
+</Project>

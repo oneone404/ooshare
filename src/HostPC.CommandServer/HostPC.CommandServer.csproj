@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\HostPC.Core\HostPC.Core.csproj" />
+    <ProjectReference Include="..\HostPC.Registry\HostPC.Registry.csproj" />
+    <ProjectReference Include="..\HostPC.Input\HostPC.Input.csproj" />
+    <ProjectReference Include="..\HostPC.Capture\HostPC.Capture.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>
